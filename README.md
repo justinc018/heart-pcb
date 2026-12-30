@@ -39,8 +39,8 @@ The NE555 is wired as an astable oscillator. C1 charges through R1 and R2 and di
 ## Design and assembly
 2-layer board, about 70 × 64 mm, with a ground pour on the back and three M3 mounting holes.
 
-![Schematic](images/schematic.png)
-![PCB layout](images/layout.png)
+![Schematic](https://github.com/justinc018/heart-pcb/blob/main/Heart%20PCB%20Schematic.jpg)
+![PCB layout](https://github.com/justinc018/heart-pcb/blob/main/Heart%20PCB%20Layout.jpg)
 
 ## Testing
 Calculated blink period: 0.66 s (1.5 Hz)
@@ -55,8 +55,7 @@ and timing resolution
   soldered assembly.
 - How to check a design against reality: I calculated a 0.66 s
   blink period and measured 0.70 s from video.
-- Troubleshooting: four LEDs did not light. [What I checked, what
-  caused it, and how I fixed it.]
+- Troubleshooting: four LEDs did not light. 
 
 ## Next revision
 - **More secure battery connection:** replace the header connection
