@@ -2,7 +2,13 @@
 
 A heart-shaped circuit board with 18 red LEDs that blink using an NE555 timer. Designed in KiCad and assembled by hand.
 
-![Finished board](images/board.jpg)
+## Photos
+![Assembled heart PCB](Heart_PCB.jpg)
+
+![Heart PCB lit up](ON_heart_PCB.jpg)
+
+## Demo
+[Watch the demo video](Video_Heart_PCB.mp4)
 
 ## How it works
 The NE555 is wired as an astable oscillator. C1 charges through R1 and R2 and discharges through R2, which sets the blink rate:
