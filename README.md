@@ -8,11 +8,12 @@ A heart-shaped circuit board with 18 red LEDs that blink using an NE555 timer. D
 ![Heart PCB lit up](https://github.com/justinc018/heart-pcb/blob/main/ON%20heart%20PCB.jpg)
 
 ## Demo
-[Watch the demo video](https://github.com/justinc018/heart-pcb/blob/main/heart_pcb_demo.mp4)
+[Watch the demo video](https://github.com/user-attachments/assets/96577780-173d-4ae9-ba7c-2b333369ce30)
 
 ## How it works
 The NE555 is wired as an astable oscillator. C1 charges through R1 and R2 and discharges through R2, which sets the blink rate:
 
+**Values:** R1 = 1 kΩ, R2 = 47.5 kΩ, C1 = 10 µF
 | Quantity | Formula | Result |
 |---|---|---|
 | Charge time | 0.693 × (R1 + R2) × C1 | 0.33 s |
@@ -47,6 +48,10 @@ Calculated blink period: 0.66 s (1.5 Hz)
 Measured from video: 0.70 s (1.4 Hz), one cycle
 Difference: about 6%, likely due to component tolerance
 and timing resolution
+
+https://github.com/user-attachments/assets/6ee67b8c-af56-43e7-a2a3-03f46d39b468
+
+
 
 ## What I learned
 - How an NE555 astable circuit uses RC charging and discharging
